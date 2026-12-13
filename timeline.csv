@@ -1,0 +1,5 @@
+timestamp_cst,timestamp_utc,actor,event,outcome,evidence
+2026-12-13T09:08:08-06:00,2026-12-13T15:08:08Z,Alex Morgan,Interactive sign-in while assigned,Success,03;07
+2026-12-13T09:11:19-06:00,2026-12-13T15:11:19Z,Casey Reed,Interactive sign-in without assignment,Failure (AADSTS50105),04;07
+2026-12-13T09:13:21-06:00,2026-12-13T15:13:21Z,Lab administrator,Remove Alex direct app assignment,Success,05
+2026-12-13T09:13:44-06:00,2026-12-13T15:13:44Z,Alex Morgan,Fresh interactive sign-in after removal,Failure (AADSTS50105),06;07
