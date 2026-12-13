@@ -18,12 +18,33 @@ I registered a single-tenant OpenID Connect test app, hosted it locally, and set
 The audit log displayed local time. The interactive sign-in log displayed UTC. I normalized both clocks to Houston time before comparing the events. Earlier interrupted and failed sign-ins during setup are not counted as the three outcome tests.
 
 1. [Assignment required](01-assignment-required.png): app sign-in stays enabled, but requires assignment.
+
+   ![Assignment required](01-assignment-required.png)
+
 2. [Alex assigned](02-alex-assigned.png): one directly assigned test user.
+
+   ![Alex assigned](02-alex-assigned.png)
+
 3. [Alex signed in](03-alex-signed-in.png): the app showed the signed-in state; identity claims are omitted.
+
+   ![Alex signed in](03-alex-signed-in.png)
+
 4. [Casey denied](04-casey-denied.png): unassigned comparison user, error `AADSTS50105`.
+
+   ![Casey denied](04-casey-denied.png)
+
 5. [Assignment removal audit](05-removal-audit.png): successful change, recorded at 09:13:21 local.
+
+   ![Assignment removal audit](05-removal-audit.png)
+
 6. [Alex denied after removal](06-alex-denied-after-removal.png): fresh sign-in failed for lack of assignment.
+
+   ![Alex denied after removal](06-alex-denied-after-removal.png)
+
 7. [Interactive sign-in evidence](07-interactive-sign-ins.png): selected rows from the app's filtered view. UPNs and other identifiers are masked; see the table above for the mapped outcomes.
+
+   ![Interactive sign-in evidence](07-interactive-sign-ins.png)
+
 
 ## Design decisions
 
