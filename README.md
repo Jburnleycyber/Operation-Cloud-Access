@@ -1,5 +1,7 @@
 # Operation Cloud Access
 
+![Operation Cloud Access: Microsoft Entra ID lab](./operation-cloud-access-thumbnail.png)
+
 **Microsoft Entra ID | Application access control | IAM portfolio lab**
 
 I built this lab to answer a question an IAM team has to answer during an access review: **Can the right person sign in, is everyone else blocked, and can I prove the change took effect when access is removed?**
